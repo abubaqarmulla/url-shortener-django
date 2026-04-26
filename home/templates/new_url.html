@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@700&display=swap" rel="stylesheet">
+
+    <style> 
+        body{
+            background-color: rgb(171, 240, 254);
+        }
+        .selfhead{
+            font-size: 90px;
+            font-weight: bolder;
+            font-family: 'Baloo Chettan 2', cursive;
+        } 
+        @media only screen and (max-width:485px){
+            .selfhead{
+                font-size: 50px;
+                font-weight: bold;
+            } 
+        }
+    </style>
+
+    <title>Shortened URL</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="selfhead text-center py-3">
+            URL Shortener
+        </div>
+    </div>
+
+    <div class="container text-center mt-5">
+        <h2 class="mb-4">✅ Your Shortened URL</h2>
+
+        <div class="mb-3">
+            <a href="{{ shortened_url }}" target="_blank" class="btn btn-success">
+                {{ shortened_url }}
+            </a>
+        </div>
+
+        <div class="mt-4">
+            <a href="/" class="btn btn-primary">Shorten Another URL</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
